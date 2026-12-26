@@ -1,0 +1,8 @@
+PASS  T01  Normal input: pending filter rows | expected: 10 | observed: 10
+PASS  T02  Missing input: update without status | expected: 400 | observed: 400
+PASS  T03  Violation: pending to closed | expected: 409 | observed: 409
+PASS  T04  Viewer sees no action button | expected: 0 | observed: 0
+PASS  T05  Recruiter moves pending to open: pending count | expected: 9 | observed: 9
+PASS  T06  Empty filter result | expected: message shown | observed: message shown
+
+6 passed, 0 failed

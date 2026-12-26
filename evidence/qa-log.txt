@@ -1,0 +1,13 @@
+PASS  S01  Normal: recruiter moves pending to open | expected: 200 | observed: 200
+PASS  S02  Missing input: no status sent | expected: 400 | observed: 400
+PASS  S03  Invalid: pending to closed | expected: 409 | observed: 409
+PASS  S04  Invalid: closed to open | expected: 409 | observed: 409
+PASS  S05  Invalid: open back to pending | expected: 409 | observed: 409
+PASS  S06  Invalid: unknown status value | expected: 400 | observed: 400
+PASS  S07  Unauthorized: viewer changes status | expected: 403 | observed: 403
+PASS  S08  Unauthorized: no role | expected: 401 | observed: 401
+PASS  S09  Unauthorized: made-up role | expected: 401 | observed: 401
+PASS  S10  Unauthorized: candidate without id | expected: 401 | observed: 401
+PASS  S11  Privacy: candidate reads another record | expected: 404 | observed: 404
+PASS  S12  Unauthorized: viewer creates application | expected: 403 | observed: 403
+FAIL (known issue)  K01  Stranger claims recruiter role | expected: 401 | observed: 200

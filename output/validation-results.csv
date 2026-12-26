@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: pending filter rows,10,10,PASS,evidence/test-log.txt
+T02,Missing input: update without status,400,400,PASS,evidence/test-log.txt
+T03,Violation: pending to closed,409,409,PASS,evidence/test-log.txt
+T04,Viewer sees no action button,0,0,PASS,evidence/test-log.txt
+T05,Recruiter moves pending to open: pending count,9,9,PASS,evidence/test-log.txt
+T06,Empty filter result,message shown,message shown,PASS,evidence/test-log.txt

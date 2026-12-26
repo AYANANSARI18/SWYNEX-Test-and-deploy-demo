@@ -1,0 +1,14 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+S01,Normal: recruiter moves pending to open,200,200,PASS,evidence/qa-log.txt
+S02,Missing input: no status sent,400,400,PASS,evidence/qa-log.txt
+S03,Invalid: pending to closed,409,409,PASS,evidence/qa-log.txt
+S04,Invalid: closed to open,409,409,PASS,evidence/qa-log.txt
+S05,Invalid: open back to pending,409,409,PASS,evidence/qa-log.txt
+S06,Invalid: unknown status value,400,400,PASS,evidence/qa-log.txt
+S07,Unauthorized: viewer changes status,403,403,PASS,evidence/qa-log.txt
+S08,Unauthorized: no role,401,401,PASS,evidence/qa-log.txt
+S09,Unauthorized: made-up role,401,401,PASS,evidence/qa-log.txt
+S10,Unauthorized: candidate without id,401,401,PASS,evidence/qa-log.txt
+S11,Privacy: candidate reads another record,404,404,PASS,evidence/qa-log.txt
+S12,Unauthorized: viewer creates application,403,403,PASS,evidence/qa-log.txt
+K01,Stranger claims recruiter role,401,200,FAIL (known issue),evidence/qa-log.txt
